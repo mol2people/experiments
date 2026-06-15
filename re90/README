@@ -1,0 +1,3 @@
+* implement Reininger-Wolf 1990 - Nonlinear prediction of stochastic processes using NNs from Signal Processing V (pp 1623-7 in https://www.eurasip.org/Proceedings/Eusipco/Eusipco1990/EUSIPCO90_VolIII.pdf)
+* done using Sonnet 4.6 at Low effort, 
+** messed with noise power N(0,1) -> N(0,0.1) -> N(0,10) -[due to overflow in SVD for G_lin]-> N(0,0.1), added predict_mean as baseline (G_mean), and all sorts weight_init versions
